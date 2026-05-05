@@ -1,0 +1,21 @@
+{
+  "name": "this-or-that-visual-testing",
+  "version": "1.0.0",
+  "description": "Visual regression testing for this-or-that game website using BackstopJS (Puppeteer + Playwright)",
+  "scripts": {
+    "backstop:init": "backstop init",
+    "backstop:reference": "backstop reference",
+    "backstop:test": "backstop test",
+    "backstop:approve": "backstop approve",
+    "backstop:report": "backstop openReport",
+    "backstop:reference-pw": "backstop reference --config=backstop-playwright.json",
+    "backstop:test-pw": "backstop test --config=backstop-playwright.json",
+    "backstop:approve-pw": "backstop approve --config=backstop-playwright.json",
+    "backstop:report-pw": "backstop openReport --config=backstop-playwright.json",
+    "backstop:test-both": "npm run backstop:test && npm run backstop:test-pw",
+    "backstop:approve-both": "npm run backstop:approve && npm run backstop:approve-pw"
+  },
+  "devDependencies": {
+    "backstopjs": "^6.3.25"
+  }
+}

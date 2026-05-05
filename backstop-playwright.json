@@ -1,0 +1,159 @@
+{
+  "id": "this-or-that-visual-tests",
+  "viewports": [
+    {
+      "label": "iPhone-SE",
+      "width": 375,
+      "height": 667
+    },
+    {
+      "label": "iPhone-12-13-14",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "label": "iPhone-14-Pro",
+      "width": 393,
+      "height": 852
+    },
+    {
+      "label": "iPhone-14-Pro-Max",
+      "width": 430,
+      "height": 932
+    },
+    {
+      "label": "Pixel-6",
+      "width": 412,
+      "height": 915
+    },
+    {
+      "label": "Pixel-7-Pro",
+      "width": 512,
+      "height": 1024
+    },
+    {
+      "label": "Galaxy-S22",
+      "width": 360,
+      "height": 780
+    },
+    {
+      "label": "Galaxy-S23-Ultra",
+      "width": 412,
+      "height": 915
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "Screen-1-Splash",
+      "url": "https://jest.com/g/this-or-that?rl=30825b",
+      "delay": 2000,
+      "selectors": ["document"],
+      "selectorExpansion": false,
+      "expect": 0,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": true,
+      "hideSelectors": [],
+      "removeSelectors": [],
+      "hoverSelectors": [],
+      "clickSelectors": [],
+      "postInteractionWait": 0,
+      "readyEvent": "",
+      "readySelector": "",
+      "hasRedirects": false,
+      "onBeforeScript": "playwright/onBefore.js",
+      "onReadyScript": "playwright/onReady.js",
+      "keyPressSelectors": [],
+      "scrollToSelector": "",
+      "asyncCaptureLimit": 5,
+      "asyncCompareLimit": 50,
+      "captureBeyondViewport": true,
+      "compareBeyondViewport": false,
+      "coverage": []
+    },
+    {
+      "label": "Screen-2-Tutorial",
+      "url": "https://jest.com/g/this-or-that?rl=30825b",
+      "delay": 3500,
+      "selectors": ["document"]
+    },
+    {
+      "label": "Screen-3-Intro-FirstPlay",
+      "url": "https://jest.com/g/this-or-that?rl=30825b",
+      "delay": 5000,
+      "selectors": ["document"]
+    },
+    {
+      "label": "Screen-4-Board-Gameplay",
+      "url": "https://jest.com/g/this-or-that?rl=30825b",
+      "delay": 6000,
+      "selectors": ["document"]
+    },
+    {
+      "label": "Screen-5-Solved",
+      "url": "https://jest.com/g/this-or-that?rl=30825b",
+      "delay": 7000,
+      "selectors": ["document"]
+    },
+    {
+      "label": "Screen-6-Results",
+      "url": "https://jest.com/g/this-or-that?rl=30825b",
+      "delay": 8000,
+      "selectors": ["document"]
+    },
+    {
+      "label": "Screen-7-CardModal-Overlay",
+      "url": "https://jest.com/g/this-or-that?rl=30825b",
+      "delay": 9000,
+      "selectors": ["document"]
+    },
+    {
+      "label": "Screen-8-StreakBroken-GoldPassUpsell",
+      "url": "https://jest.com/g/this-or-that?rl=30825b",
+      "delay": 10000,
+      "selectors": ["document"]
+    },
+    {
+      "label": "Screen-9-StreakSafe-Confirmation",
+      "url": "https://jest.com/g/this-or-that?rl=30825b",
+      "delay": 11000,
+      "selectors": ["document"]
+    },
+    {
+      "label": "Screen-10-GoldPassExpired-Upsell",
+      "url": "https://jest.com/g/this-or-that?rl=30825b",
+      "delay": 12000,
+      "selectors": ["document"]
+    },
+    {
+      "label": "Screen-11-Archive-Calendar",
+      "url": "https://jest.com/g/this-or-that?rl=30825b",
+      "delay": 13000,
+      "selectors": ["document"]
+    }
+  ],
+  "paths": {
+    "bitmaps_reference": "backstop_data/bitmaps_reference",
+    "bitmaps_test": "backstop_data/bitmaps_test",
+    "engine_scripts": "backstop_data/engine_scripts",
+    "html_report": "backstop_data/html_report",
+    "ci_report": "backstop_data/ci_report"
+  },
+  "report": [
+    "browser",
+    "json"
+  ],
+  "engine": "playwright",
+  "engineOptions": {
+    "args": [
+      "--no-sandbox"
+    ]
+  },
+  "asyncCaptureLimit": 5,
+  "asyncCompareLimit": 50,
+  "archiveReport": false,
+  "archiveReportLabel": "",
+  "misMatchThreshold": 0.1,
+  "projectName": "this-or-that",
+  "debug": false,
+  "debugWindow": false
+}
